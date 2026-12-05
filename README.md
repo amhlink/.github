@@ -30,6 +30,14 @@ Early prototypes and active utility experiments incubated at [amhlink.com/labs](
 - **Data minimization**: When a feature needs the network, payloads are encrypted on-device and kept only briefly.
 - **Source & security**: Our application repositories are maintained privately. For support, bug reports, or security disclosures, contact [support@amhlink.com](mailto:support@amhlink.com).
 
+## Free Offline Printables & Guides
+
+- [Sotto Printable AAC Cards](https://amhlink.com/sotto/printable-aac-cards/?utm_source=github&utm_medium=org_profile): Free A4 and US Letter cut-out AAC starter cards, Caregiver Ask tiles, and Safety Card.
+- [Sotto Offline AAC Guide](https://amhlink.com/sotto/offline-aac-guide/?utm_source=github&utm_medium=org_profile): Practical guide comparing offline AAC apps, paid boards, and paper PECS cards.
+- [Sotto Hospital Communication Board](https://amhlink.com/sotto/hospital-communication-board/?utm_source=github&utm_medium=org_profile): Single-page bedside board with 16 tiles, 0-10 visual pain strip, and spelling mode.
+- [Tempo Printable Visual Schedule](https://amhlink.com/tempo/printable-schedule/?utm_source=github&utm_medium=org_profile): Free A4 and US Letter First-Then mat and daily routine cards.
+- [Tempo Visual Schedule Guide](https://amhlink.com/tempo/visual-schedule-guide/?utm_source=github&utm_medium=org_profile): Practical guide to visual routine strips, First-Then boards, and offline timers.
+
 ---
 
 <sub>[amhlink.com](https://amhlink.com?utm_source=github&utm_medium=org_profile) · [AMHLink Labs](https://amhlink.com/labs/?utm_source=github&utm_medium=org_profile) · [Studio Privacy Policy](https://amhlink.com/privacy/?utm_source=github&utm_medium=org_profile) · [support@amhlink.com](mailto:support@amhlink.com)<br>© 2026 AMHLINK PTE. LTD.</sub>
