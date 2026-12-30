@@ -24,6 +24,7 @@ Early prototypes and active utility experiments incubated at [amhlink.com/labs](
 | **[SnapLane](https://amhlink.com/snaplane/?c=gh)** (`EXP-03`) | Offline 1v1 3-lane tactical auto-battler with snap-together rule cards, Daily Lane puzzles, and 15-stage Gauntlet. | `PROTOTYPE` · [Overview](https://amhlink.com/snaplane/?c=gh) · [Privacy](https://amhlink.com/snaplane/privacy.html?c=gh) |
 | **[Folio](https://amhlink.com/folio/?c=gh)** (`EXP-04`) | Private offline net worth tracker for stocks, property, cash, debt, and insurance with optional Google Sheet backup. | `CONCEPT` · [Overview](https://amhlink.com/folio/?c=gh) · [Privacy](https://amhlink.com/folio/privacy.html?c=gh) |
 | **[Ember](https://amhlink.com/labs/?c=gh)** (`EXP-08`) | Offline encrypted flip-book diary with notes, photos, and voice memos stored on your device. | `CONCEPT` · [Privacy](https://amhlink.com/privacy/?c=gh) |
+| **[Hush](https://amhlink.com/labs/?c=gh)** (`EXP-09`) | Offline comfort sound-masking concept: 1-tap Shield, Warmth slider, and custom sound loops. | `CONCEPT` · [Privacy](https://amhlink.com/privacy/?c=gh) |
 
 ## How We Work
 
